@@ -1,3 +1,35 @@
+.App{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.Todo-wrapper{
+  width: 500px;
+  height: 500px;
+  background-color: #19bfe4;
+}
+.todoitem{
+  border-bottom: 2px solid black;
+  padding: 10px 5px;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.align{
+  display: flex;
+  justify-content: right;
+}
+.todoitem span.completed{
+  text-decoration: line-through;
+}
+
+
+
+
+
 .App {
   text-align: center;
 }
